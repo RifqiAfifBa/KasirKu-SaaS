@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — KasirKu SaaS</title>
+  <meta name="description" content="Masuk ke akun KasirKu SaaS untuk mulai mencatat transaksi toko Anda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#loginForm">Lewati ke formulir masuk</a>
+
+  <div class="auth-shell">
+    <aside class="auth-hero" aria-label="Informasi KasirKu">
+      <a class="brand" href="index.html" aria-label="KasirKu SaaS beranda">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text"><strong>KasirKu</strong><span>SaaS</span></span>
+      </a>
+      <div>
+        <span class="auth-badge">Masuk ke Dasbor</span>
+        <h1 class="auth-hero-title">Selamat datang kembali, siap <em>jualan</em> hari ini?</h1>
+        <p class="auth-hero-lead">Lanjutkan transaksi, pantau stok, dan lihat laporan penjualan toko Anda dari satu tempat. Semua data tersimpan aman di akun toko Anda.</p>
+        <div class="auth-points">
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Kasir cepat dengan pencarian produk dan pintasan F2.</span></div>
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Pembayaran tunai, QRIS, dan transfer dengan kembalian otomatis.</span></div>
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Stok, piutang pelanggan, dan laporan laba selalu terbarui.</span></div>
+        </div>
+      </div>
+      <div class="auth-hero-foot">
+        <span>© 2026 KasirKu SaaS</span>
+        <a href="dokumentasi.html">Butuh panduan? Buka Pusat Bantuan →</a>
+      </div>
+    </aside>
+
+    <main class="auth-panel" id="main">
+      <div class="auth-box">
+        <div class="auth-top">
+          <span>Belum punya akun?</span>
+          <a href="register.html">Daftar gratis</a>
+        </div>
+        <p class="auth-label">Masuk Akun</p>
+        <h2 class="auth-title">Masuk ke KasirKu</h2>
+        <p class="auth-desc">Gunakan email atau nomor WhatsApp yang terdaftar. Akun demo sudah terisi otomatis — Anda tinggal menekan tombol masuk.</p>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="loginEmail">Email atau nomor WhatsApp</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon" aria-hidden="true">✉️</span>
+              <input class="input" type="text" id="loginEmail" name="loginEmail" value="budi@kopisenja.id" autocomplete="username" placeholder="contoh: budi@kopisenja.id" aria-describedby="loginEmailError" required>
+            </div>
+            <p class="field-error" id="loginEmailError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="loginPassword">Sandi</label>
+            <div class="input-icon-wrap has-action">
+              <span class="input-icon" aria-hidden="true">🔒</span>
+              <input class="input" type="password" id="loginPassword" name="loginPassword" value="kasirdemo" autocomplete="current-password" placeholder="Masukkan sandi" aria-describedby="loginPasswordError" required>
+              <button class="input-action" type="button" data-toggle-password="loginPassword" aria-pressed="false">Tampilkan</button>
+            </div>
+            <p class="field-error" id="loginPasswordError" aria-live="polite"></p>
+          </div>
+
+          <div class="auth-form-row">
+            <label class="check-field">
+              <input type="checkbox" id="rememberMe" name="rememberMe" checked>
+              <span>Ingat saya di perangkat ini</span>
+            </label>
+            <a class="forgot-link" href="lupa-password.html">Lupa sandi?</a>
+          </div>
+
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Masuk ke Kasir</button>
+        </form>
+
+        <div class="auth-divider">atau</div>
+
+        <button class="btn btn-outline btn-block" type="button" id="demoBtn">Coba Mode Demo (tanpa daftar)</button>
+
+        <div class="auth-waitlist">
+          <div>
+            <strong>Butuh panduan sebelum mulai?</strong>
+            <span>Pelajari alur kasir, stok, dan laporan dalam 5 menit.</span>
+          </div>
+          <a class="badge" href="dokumentasi.html">Buka</a>
+        </div>
+
+        <p class="auth-footer">Dengan masuk, Anda menyetujui <a href="dokumentasi.html#faq">Syarat Layanan</a> dan <a href="dokumentasi.html#faq">Kebijakan Privasi</a> KasirKu SaaS.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

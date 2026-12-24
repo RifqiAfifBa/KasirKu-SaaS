@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelanggan &amp; Piutang — KasirKu SaaS</title>
+  <meta name="description" content="Kelola data pelanggan, batas kredit, sisa piutang, pengingat WhatsApp, dan cicilan di KasirKu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="pelanggan" class="app-page">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi aplikasi">
+      <a class="side-brand" href="index.html" aria-label="KasirKu SaaS beranda">
+        <span class="side-logo" aria-hidden="true">K</span>
+        <span class="side-brand-text"><strong>KasirKu</strong><span>Kopi Senja • Klaten</span></span>
+      </a>
+      <nav class="side-nav" aria-label="Menu utama">
+        <span class="side-label">Operasional</span>
+        <a class="side-link" href="pos.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Kasir (POS)</span>
+        </a>
+        <a class="side-link" href="keranjang.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 3h2l2.4 12.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 7H6"/></svg>
+          <span>Keranjang</span>
+          <span class="side-count" id="sideCartCount" hidden>0</span>
+        </a>
+        <span class="side-label">Inventaris &amp; Analitik</span>
+        <a class="side-link" href="stok.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
+          <span>Stok Produk</span>
+          <span class="side-count" id="sideLowCount" hidden>0</span>
+        </a>
+        <a class="side-link" href="laporan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+          <span>Laporan Penjualan</span>
+        </a>
+        <a class="side-link is-active" href="pelanggan.html" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5"/><path d="M18.5 20a5.5 5.5 0 0 0-3-4.9"/></svg>
+          <span>Pelanggan &amp; Piutang</span>
+        </a>
+        <span class="side-label">Sistem</span>
+        <a class="side-link" href="pengaturan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9L7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+          <span>Pengaturan Toko</span>
+        </a>
+        <a class="side-link" href="printer.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="13" width="12" height="8" rx="1"/><path d="M6 17H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-3"/></svg>
+          <span>Printer Thermal</span>
+        </a>
+        <a class="side-link" href="dokumentasi.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Pusat Bantuan</span>
+        </a>
+      </nav>
+      <div class="side-foot">
+        <div class="shift-card">
+          <span class="shift-card-label">Shift Aktif</span>
+          <div class="shift-card-title"><span class="shift-dot" aria-hidden="true"></span>Shift Pagi</div>
+          <p class="shift-card-meta">08.00 – 16.00 • Kasir Budi Santoso</p>
+        </div>
+        <div class="side-user">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <div class="side-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></div>
+          <a class="side-logout" href="index.html" aria-label="Keluar ke beranda" title="Keluar">⏻</a>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim" aria-hidden="true"></div>
+
+    <main class="app-main" id="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <span class="topbar-shift"><span class="dot" aria-hidden="true"></span>Shift Pagi • Budi Santoso</span>
+        <div class="topbar-spacer"></div>
+        <a class="icon-btn" href="printer.html" aria-label="Pengaturan printer thermal" title="Printer Thermal">🖨️</a>
+        <a class="topbar-user" href="pengaturan.html" aria-label="Buka pengaturan akun">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <span class="topbar-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></span>
+        </a>
+      </header>
+
+      <div class="page-body">
+        <div class="page-intro">
+          <div>
+            <p class="eyebrow">CRM Sederhana</p>
+            <h1>Pelanggan &amp; Piutang</h1>
+            <p>Pantau pelanggan tetap, batas kredit, dan tagihan yang belum lunas.</p>
+          </div>
+          <div class="page-intro-actions">
+            <button class="btn btn-outline" type="button" id="addDebtBtn">+ Catat Utang</button>
+            <button class="btn btn-primary" type="button" id="addCustomerBtn">+ Tambah Pelanggan</button>
+          </div>
+        </div>
+
+        <div class="stats-grid stats-grid-3" aria-label="Ringkasan pelanggan">
+          <div class="stat-card">
+            <div class="stat-top"><span class="stat-label">Total Pelanggan</span><span class="stat-icon" aria-hidden="true">👥</span></div>
+            <div class="stat-value" id="custTotal">0</div>
+            <p class="stat-note">Pelanggan terdaftar di buku kontak</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top"><span class="stat-label">Total Piutang</span><span class="stat-icon is-amber" aria-hidden="true">💳</span></div>
+            <div class="stat-value is-amber" id="custPiutang">Rp 0</div>
+            <p class="stat-note">Sisa tagihan yang belum dibayar pelanggan</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-top"><span class="stat-label">Jatuh Tempo</span><span class="stat-icon is-red" aria-hidden="true">⏰</span></div>
+            <div class="stat-value is-red" id="custDue">0</div>
+            <p class="stat-note">Pelanggan yang perlu segera diingatkan</p>
+          </div>
+        </div>
+
+        <div class="toolbar" aria-label="Filter pelanggan">
+          <div class="search-field">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <label class="sr-only" for="customerSearch">Cari pelanggan</label>
+            <input class="search-input" type="search" id="customerSearch" placeholder="Cari nama, nomor WhatsApp, atau catatan…" autocomplete="off">
+          </div>
+          <label class="sr-only" for="customerStatusFilter">Filter status pembayaran</label>
+          <select class="select select-sm" id="customerStatusFilter">
+            <option value="">Semua status</option>
+            <option value="Belum Lunas">Belum Lunas</option>
+            <option value="Lunas">Lunas</option>
+            <option value="Jatuh Tempo">Jatuh Tempo</option>
+          </select>
+        </div>
+
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">Daftar pelanggan dengan batas kredit, sisa piutang, tempo, status, serta tombol rincian pembelian</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Pelanggan</th>
+                  <th scope="col">WhatsApp</th>
+                  <th scope="col">Batas Kredit</th>
+                  <th scope="col">Sisa Piutang</th>
+                  <th scope="col">Jatuh Tempo</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="customerTableBody">
+                <tr><td colspan="7"><div class="table-empty"><span class="empty-emoji" aria-hidden="true">👥</span><strong>Memuat pelanggan…</strong></div></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span>Klik “Rincian” untuk melihat transaksi dan item yang dibeli pelanggan. Gunakan “Ingatkan WA” atau “Catat Cicilan” untuk menindaklanjuti tagihan; cicilan dialokasikan ke utang tertua lebih dulu.</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal" id="installmentModal" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="installmentTitle">
+      <div class="modal-dialog-head">
+        <div>
+          <h2 id="installmentTitle">Catat Cicilan</h2>
+          <p class="modal-sub">Pelanggan: <strong id="instCustomerName">-</strong></p>
+        </div>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Tutup formulir cicilan">✕</button>
+      </div>
+      <div class="installment-info">
+        Sisa piutang saat ini <strong id="instRemaining">Rp 0</strong>. Masukkan nominal yang dibayarkan pelanggan; status otomatis menjadi Lunas bila sisa piutang menjadi Rp 0.
+      </div>
+      <form id="installmentForm" novalidate>
+        <input type="hidden" id="instCustomerId" name="instCustomerId">
+        <div class="field">
+          <label for="cicilanNominal">Nominal cicilan (Rp)</label>
+          <input class="input" type="number" id="cicilanNominal" name="cicilanNominal" min="1" step="1000" placeholder="contoh: 100000" required>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="modal-dialog-foot">
+          <button class="btn btn-ghost" type="button" data-modal-close>Batal</button>
+          <button class="btn btn-primary" type="submit">Simpan Cicilan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="debtModal" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="debtTitle">
+      <div class="modal-dialog-head">
+        <div>
+          <h2 id="debtTitle">Catat Utang Manual</h2>
+          <p class="modal-sub">Gunakan untuk mencatat tagihan awal atau utang yang tidak melalui keranjang.</p>
+        </div>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Tutup formulir utang">✕</button>
+      </div>
+      <form id="debtForm" novalidate>
+        <div class="field">
+          <label for="debtCustomer">Pelanggan</label>
+          <select class="select" id="debtCustomer" name="debtCustomer">
+            <option value="">— Pilih pelanggan —</option>
+          </select>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="utang-info" id="debtInfo" aria-live="polite">Pilih pelanggan untuk melihat sisa batas kredit.</div>
+        <div class="field">
+          <label for="debtNominal">Nominal utang (Rp)</label>
+          <input class="input" type="number" id="debtNominal" name="debtNominal" min="1" step="1000" placeholder="contoh: 200000" required>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="debtTempo">Tanggal jatuh tempo</label>
+          <input class="input" type="date" id="debtTempo" name="debtTempo" required>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="debtNote">Catatan <span class="muted-sm">(opsional)</span></label>
+          <input class="input" type="text" id="debtNote" name="debtNote" placeholder="contoh: Utang awal bulan lalu">
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="modal-dialog-foot">
+          <button class="btn btn-ghost" type="button" data-modal-close>Batal</button>
+          <button class="btn btn-primary" type="submit">Simpan Utang</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="customerModal" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="customerModalTitle">
+      <div class="modal-dialog-head">
+        <h2 id="customerModalTitle">Tambah Pelanggan Baru</h2>
+        <button class="icon-btn" type="button" data-modal-close aria-label="Tutup formulir pelanggan">✕</button>
+      </div>
+      <form id="customerForm" novalidate>
+        <div class="field">
+          <label for="custNama">Nama pelanggan</label>
+          <input class="input" type="text" id="custNama" name="custNama" placeholder="contoh: Bu Sari" required>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="custTelepon">Nomor WhatsApp</label>
+          <input class="input" type="tel" id="custTelepon" name="custTelepon" inputmode="tel" placeholder="contoh: 081234567890" required>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="custCatatan">Catatan</label>
+          <input class="input" type="text" id="custCatatan" name="custCatatan" placeholder="contoh: Pelanggan tetap, kantor dekat toko">
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="custLimit">Batas kredit (Rp)</label>
+          <input class="input" type="number" id="custLimit" name="custLimit" min="0" step="50000" placeholder="500000">
+          <p class="form-hint">Kosongkan untuk memakai batas bawaan Rp 500.000.</p>
+          <p class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="modal-dialog-foot">
+          <button class="btn btn-ghost" type="button" data-modal-close>Batal</button>
+          <button class="btn btn-primary" type="submit">Simpan Pelanggan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tour.js"></script>
+</body>
+</html>

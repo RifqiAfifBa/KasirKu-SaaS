@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Gratis — KasirKu SaaS</title>
+  <meta name="description" content="Daftar akun toko KasirKu SaaS gratis dan mulai catat transaksi UMKM Anda dalam hitungan menit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#registerForm">Lewati ke formulir pendaftaran</a>
+
+  <div class="auth-shell">
+    <aside class="auth-hero" aria-label="Informasi KasirKu">
+      <a class="brand" href="index.html" aria-label="KasirKu SaaS beranda">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span class="brand-text"><strong>KasirKu</strong><span>SaaS</span></span>
+      </a>
+      <div>
+        <span class="auth-badge">Akun Baru • Gratis</span>
+        <h1 class="auth-hero-title">Mulai kelola toko Anda dengan <em>catatan</em> yang rapi.</h1>
+        <p class="auth-hero-lead">Buat akun toko KasirKu dan dapatkan akses ke kasir, manajemen stok, serta laporan penjualan. Gratis untuk 1 toko dan 1 pengguna kasir.</p>
+        <div class="auth-points">
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Tidak perlu instalasi — cukup buka lewat browser.</span></div>
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Struk digital bisa dikirim lewat WhatsApp pelanggan.</span></div>
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Tutorial interaktif membantu Anda mengenal layar kasir.</span></div>
+          <div class="auth-point"><span aria-hidden="true">✓</span><span>Upgrade ke paket Pro kapan saja saat usaha tumbuh.</span></div>
+        </div>
+      </div>
+      <div class="auth-hero-foot">
+        <span>© 2026 KasirKu SaaS</span>
+        <a href="dokumentasi.html">Pelajari fitur di Pusat Bantuan →</a>
+      </div>
+    </aside>
+
+    <main class="auth-panel" id="main">
+      <div class="auth-box">
+        <div class="auth-top">
+          <span>Sudah punya akun?</span>
+          <a href="login.html">Masuk sekarang</a>
+        </div>
+        <p class="auth-label">Daftar Toko Baru</p>
+        <h2 class="auth-title">Buat akun KasirKu</h2>
+        <p class="auth-desc">Cukup isi data toko dan kontak aktif. Setelah akun dibuat, Anda akan diarahkan ke halaman masuk.</p>
+        <span class="trial-pill"><span class="trial-dot" aria-hidden="true"></span>Coba gratis 14 hari untuk fitur Pro</span>
+
+        <form id="registerForm" novalidate>
+          <div class="field">
+            <label for="regNama">Nama lengkap pemilik</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon" aria-hidden="true">👤</span>
+              <input class="input" type="text" id="regNama" name="regNama" autocomplete="name" placeholder="contoh: Budi Santoso" required>
+            </div>
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="regToko">Nama toko atau usaha</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon" aria-hidden="true">🏪</span>
+              <input class="input" type="text" id="regToko" name="regToko" autocomplete="organization" placeholder="contoh: Kopi Senja" required>
+            </div>
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="regKontak">Email atau nomor WhatsApp</label>
+            <div class="input-icon-wrap">
+              <span class="input-icon" aria-hidden="true">✉️</span>
+              <input class="input" type="text" id="regKontak" name="regKontak" autocomplete="email" placeholder="contoh: budi@kopisenja.id atau 081234567890" required>
+            </div>
+            <p class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="regPassword">Sandi</label>
+              <div class="input-icon-wrap has-action">
+                <span class="input-icon" aria-hidden="true">🔒</span>
+                <input class="input" type="password" id="regPassword" name="regPassword" autocomplete="new-password" placeholder="Minimal 8 karakter" minlength="8" required>
+                <button class="input-action" type="button" data-toggle-password="regPassword" aria-pressed="false">Tampilkan</button>
+              </div>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="regConfirm">Ulangi sandi</label>
+              <div class="input-icon-wrap has-action">
+                <span class="input-icon" aria-hidden="true">🔐</span>
+                <input class="input" type="password" id="regConfirm" name="regConfirm" autocomplete="new-password" placeholder="Ketik ulang sandi" minlength="8" required>
+                <button class="input-action" type="button" data-toggle-password="regConfirm" aria-pressed="false">Tampilkan</button>
+              </div>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="check-field">
+              <input type="checkbox" id="regTerms" name="regTerms" aria-describedby="termsError" required>
+              <span>Saya menyetujui <a href="dokumentasi.html#faq">Syarat &amp; Ketentuan</a> serta <a href="dokumentasi.html#faq">Kebijakan Privasi</a> KasirKu SaaS.</span>
+            </label>
+            <p class="field-error" id="termsError" aria-live="polite"></p>
+          </div>
+
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Buat Akun Toko</button>
+        </form>
+
+        <div class="auth-divider">atau</div>
+
+        <a class="btn btn-outline btn-block" href="login.html">Sudah punya akun? Masuk</a>
+
+        <p class="auth-footer">Data toko Anda hanya digunakan untuk keperluan layanan KasirKu. Kami tidak mengirim spam atau membagikan data ke pihak ketiga.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

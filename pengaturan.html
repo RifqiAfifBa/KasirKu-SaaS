@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan Toko — KasirKu SaaS</title>
+  <meta name="description" content="Atur profil toko, pengguna dan hak akses, serta jadwal shift kasir di KasirKu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="pengaturan" class="app-page">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi aplikasi">
+      <a class="side-brand" href="index.html" aria-label="KasirKu SaaS beranda">
+        <span class="side-logo" aria-hidden="true">K</span>
+        <span class="side-brand-text"><strong>KasirKu</strong><span>Kopi Senja • Klaten</span></span>
+      </a>
+      <nav class="side-nav" aria-label="Menu utama">
+        <span class="side-label">Operasional</span>
+        <a class="side-link" href="pos.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Kasir (POS)</span>
+        </a>
+        <a class="side-link" href="keranjang.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 3h2l2.4 12.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 7H6"/></svg>
+          <span>Keranjang</span>
+          <span class="side-count" id="sideCartCount" hidden>0</span>
+        </a>
+        <span class="side-label">Inventaris &amp; Analitik</span>
+        <a class="side-link" href="stok.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
+          <span>Stok Produk</span>
+          <span class="side-count" id="sideLowCount" hidden>0</span>
+        </a>
+        <a class="side-link" href="laporan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+          <span>Laporan Penjualan</span>
+        </a>
+        <a class="side-link" href="pelanggan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5"/><path d="M18.5 20a5.5 5.5 0 0 0-3-4.9"/></svg>
+          <span>Pelanggan &amp; Piutang</span>
+        </a>
+        <span class="side-label">Sistem</span>
+        <a class="side-link is-active" href="pengaturan.html" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9L7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+          <span>Pengaturan Toko</span>
+        </a>
+        <a class="side-link" href="printer.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="13" width="12" height="8" rx="1"/><path d="M6 17H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-3"/></svg>
+          <span>Printer Thermal</span>
+        </a>
+        <a class="side-link" href="dokumentasi.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Pusat Bantuan</span>
+        </a>
+      </nav>
+      <div class="side-foot">
+        <div class="shift-card">
+          <span class="shift-card-label">Shift Aktif</span>
+          <div class="shift-card-title"><span class="shift-dot" aria-hidden="true"></span>Shift Pagi</div>
+          <p class="shift-card-meta">08.00 – 16.00 • Kasir Budi Santoso</p>
+        </div>
+        <div class="side-user">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <div class="side-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></div>
+          <a class="side-logout" href="index.html" aria-label="Keluar ke beranda" title="Keluar">⏻</a>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim" aria-hidden="true"></div>
+
+    <main class="app-main" id="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <span class="topbar-shift"><span class="dot" aria-hidden="true"></span>Shift Pagi • Budi Santoso</span>
+        <div class="topbar-spacer"></div>
+        <a class="icon-btn" href="printer.html" aria-label="Pengaturan printer thermal" title="Printer Thermal">🖨️</a>
+        <a class="topbar-user" href="pengaturan.html" aria-label="Buka pengaturan akun">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <span class="topbar-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></span>
+        </a>
+      </header>
+
+      <div class="page-body">
+        <div class="page-intro">
+          <div>
+            <p class="eyebrow">Sistem</p>
+            <h1>Pengaturan Toko</h1>
+            <p>Kelola identitas toko, pengguna, hak akses, dan jadwal shift kasir.</p>
+          </div>
+          <div class="page-intro-actions">
+            <a class="btn btn-outline btn-sm" href="printer.html">Atur Printer Thermal</a>
+            <a class="btn btn-outline btn-sm" href="dokumentasi.html#panduan">Panduan pengaturan</a>
+          </div>
+        </div>
+
+        <div class="settings-grid">
+          <section class="card card-pad" aria-labelledby="storeTitle">
+            <div class="card-head">
+              <div>
+                <h2 id="storeTitle" class="section-h">Profil Toko</h2>
+                <p class="muted-sm card-sub">Informasi ini tampil pada struk dan header aplikasi kasir.</p>
+              </div>
+            </div>
+            <form id="storeForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="storeNama">Nama toko</label>
+                  <input class="input" type="text" id="storeNama" name="storeNama" placeholder="contoh: Kopi Senja" required>
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="storeTelepon">Nomor telepon</label>
+                  <input class="input" type="tel" id="storeTelepon" name="storeTelepon" placeholder="contoh: 0812-3456-7890" required>
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field field-span">
+                  <label for="storeAlamat">Alamat toko</label>
+                  <input class="input" type="text" id="storeAlamat" name="storeAlamat" placeholder="contoh: Jl. Pemuda No. 12, Klaten" required>
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="storeEmail">Email toko</label>
+                  <input class="input" type="email" id="storeEmail" name="storeEmail" placeholder="contoh: halo@kopisenja.id">
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="storeBuka">Jam buka</label>
+                  <input class="input" type="time" id="storeBuka" name="storeBuka">
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="storeTutup">Jam tutup</label>
+                  <input class="input" type="time" id="storeTutup" name="storeTutup">
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field field-span">
+                  <label for="storeCatatan">Catatan kaki struk</label>
+                  <textarea class="textarea" id="storeCatatan" name="storeCatatan" placeholder="contoh: Terima kasih sudah berbelanja!"></textarea>
+                  <p class="form-hint">Teks ini dicetak di bagian bawah struk pelanggan.</p>
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Simpan Perubahan</button>
+                <button class="btn btn-ghost btn-danger-text" type="button" id="resetStoreBtn">Kembalikan Default</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="card card-pad" aria-labelledby="userTitle">
+            <div class="card-head">
+              <div>
+                <h2 id="userTitle" class="section-h">Pengguna &amp; Hak Akses</h2>
+                <p class="muted-sm card-sub">Ubah peran anggota tim untuk membatasi fitur yang dapat mereka akses.</p>
+              </div>
+            </div>
+            <div class="user-list" id="userList"></div>
+            <div class="role-notes">
+              <div><strong>Owner</strong><span>Mengakses seluruh fitur, termasuk laporan keuangan, pengaturan toko, pengguna, dan konfigurasi printer.</span></div>
+              <div><strong>Kasir</strong><span>Memproses transaksi, mengelola keranjang, melihat katalog, dan mencatat cicilan pelanggan tanpa mengubah pengaturan toko.</span></div>
+            </div>
+          </section>
+        </div>
+
+        <section class="shift-section" aria-labelledby="shiftTitle">
+          <div class="section-row-head">
+            <div>
+              <h2 id="shiftTitle">Jadwal &amp; Rekap Shift</h2>
+              <p>Ringkasan kas awal, penjualan, pengeluaran, dan selisih kas untuk setiap shift.</p>
+            </div>
+          </div>
+          <div class="shift-grid" id="shiftGrid"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tour.js"></script>
+</body>
+</html>

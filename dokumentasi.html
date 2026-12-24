@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Bantuan &amp; Dokumentasi — KasirKu SaaS</title>
+  <meta name="description" content="Panduan fitur KasirKu SaaS: kasir, keranjang dan pembeli, pembayaran tunai/non-tunai/utang, struk, stok, laporan, pelanggan dan piutang, arsitektur informasi, skor SUS, FAQ, serta kontak dukungan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dokumentasi" class="app-page">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi aplikasi">
+      <a class="side-brand" href="index.html" aria-label="KasirKu SaaS beranda">
+        <span class="side-logo" aria-hidden="true">K</span>
+        <span class="side-brand-text"><strong>KasirKu</strong><span>Kopi Senja • Klaten</span></span>
+      </a>
+      <nav class="side-nav" aria-label="Menu utama">
+        <span class="side-label">Operasional</span>
+        <a class="side-link" href="pos.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Kasir (POS)</span>
+        </a>
+        <a class="side-link" href="keranjang.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 3h2l2.4 12.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 7H6"/></svg>
+          <span>Keranjang</span>
+          <span class="side-count" id="sideCartCount" hidden>0</span>
+        </a>
+        <span class="side-label">Inventaris &amp; Analitik</span>
+        <a class="side-link" href="stok.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
+          <span>Stok Produk</span>
+          <span class="side-count" id="sideLowCount" hidden>0</span>
+        </a>
+        <a class="side-link" href="laporan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+          <span>Laporan Penjualan</span>
+        </a>
+        <a class="side-link" href="pelanggan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5"/><path d="M18.5 20a5.5 5.5 0 0 0-3-4.9"/></svg>
+          <span>Pelanggan &amp; Piutang</span>
+        </a>
+        <span class="side-label">Sistem</span>
+        <a class="side-link" href="pengaturan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9L7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+          <span>Pengaturan Toko</span>
+        </a>
+        <a class="side-link" href="printer.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="13" width="12" height="8" rx="1"/><path d="M6 17H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-3"/></svg>
+          <span>Printer Thermal</span>
+        </a>
+        <a class="side-link is-active" href="dokumentasi.html" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Pusat Bantuan</span>
+        </a>
+      </nav>
+      <div class="side-foot">
+        <div class="shift-card">
+          <span class="shift-card-label">Shift Aktif</span>
+          <div class="shift-card-title"><span class="shift-dot" aria-hidden="true"></span>Shift Pagi</div>
+          <p class="shift-card-meta">08.00 – 16.00 • Kasir Budi Santoso</p>
+        </div>
+        <div class="side-user">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <div class="side-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></div>
+          <a class="side-logout" href="index.html" aria-label="Keluar ke beranda" title="Keluar">⏻</a>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim" aria-hidden="true"></div>
+
+    <main class="app-main" id="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <span class="topbar-shift"><span class="dot" aria-hidden="true"></span>Shift Pagi • Budi Santoso</span>
+        <div class="topbar-spacer"></div>
+        <a class="icon-btn" href="printer.html" aria-label="Pengaturan printer thermal" title="Printer Thermal">🖨️</a>
+        <a class="topbar-user" href="pengaturan.html" aria-label="Buka pengaturan akun">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <span class="topbar-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></span>
+        </a>
+      </header>
+
+      <div class="page-body">
+        <section class="doc-hero" aria-labelledby="docTitle">
+          <p class="eyebrow">Pusat Bantuan</p>
+          <h1 id="docTitle">Dokumentasi &amp; Panduan KasirKu</h1>
+          <p>Semua yang Anda butuhkan untuk menguasai KasirKu: langkah penggunaan tiap fitur, pengelolaan pembeli dan utang pelanggan, arsitektur informasi aplikasi, hasil uji System Usability Scale, serta kanal dukungan yang siap membantu.</p>
+          <div class="doc-hero-actions">
+            <a class="btn btn-primary" href="pos.html">Buka Layar Kasir</a>
+            <a class="btn btn-outline" href="dokumentasi.html?tour=1">🧭 Putar Ulang Tutorial</a>
+            <a class="btn btn-outline" href="#kontak">Hubungi Dukungan</a>
+          </div>
+        </section>
+
+        <nav class="doc-toc" aria-label="Daftar isi dokumentasi">
+          <a href="#panduan">Panduan Fitur</a>
+          <a href="#arsitektur">Arsitektur Informasi</a>
+          <a href="#sus">Skor SUS</a>
+          <a href="#faq">FAQ</a>
+          <a href="#kontak">Kontak Dukungan</a>
+        </nav>
+
+        <section class="doc-section" id="panduan" aria-labelledby="panduanTitle">
+          <div class="doc-section-head">
+            <h2 id="panduanTitle"><span class="sec-ico" aria-hidden="true">📘</span>Panduan Penggunaan Fitur</h2>
+            <p>Ikuti langkah-langkah singkat berikut untuk menjalankan setiap fitur. Klik tautan di bagian bawah kartu untuk langsung membuka halamannya.</p>
+          </div>
+
+          <div class="doc-search-row">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <label class="sr-only" for="docSearch">Cari panduan fitur</label>
+            <input class="input" type="search" id="docSearch" placeholder="Cari panduan, misalnya: diskon, struk, stok…" autocomplete="off">
+          </div>
+
+          <div class="guide-grid">
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">🧾</span><h3>Mencatat Transaksi di Kasir (POS)</h3></div>
+              <ol class="guide-steps">
+                <li>Buka menu <strong>Kasir (POS)</strong> dari sidebar.</li>
+                <li>Cari produk dengan mengetik nama/SKU atau tekan <strong>F2</strong> untuk fokus ke kolom pencarian.</li>
+                <li>Gunakan tab kategori (Semua, Favorit, Minuman, Makanan, Paket) untuk mempersempit katalog.</li>
+                <li>Klik tombol <strong>+</strong> pada kartu produk untuk menambahkannya ke keranjang.</li>
+                <li>Periksa total di panel keranjang, lalu klik <strong>Bayar Sekarang</strong>.</li>
+              </ol>
+              <a class="guide-card-link" href="pos.html">Buka Kasir (POS) →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">🧺</span><h3>Mengatur Pembeli, Jumlah, Diskon, dan Pesanan Tertunda</h3></div>
+              <ol class="guide-steps">
+                <li>Buka halaman <strong>Keranjang</strong> dari sidebar atau tombol “Ubah Pesanan”.</li>
+                <li>Di bagian Ringkasan Pembayaran, pilih <strong>Pelanggan</strong> sebagai pembeli pesanan agar riwayat belanjanya tercatat. Pilihan ini terbawa ke pembayaran dan struk.</li>
+                <li>Gunakan tombol <strong>−</strong> dan <strong>+</strong> untuk menyesuaikan jumlah tiap item; jumlah tidak bisa melebihi stok.</li>
+                <li>Pilih diskon 0%, 5%, atau 10% di bagian Ringkasan Pembayaran.</li>
+                <li>Klik <strong>Lanjut ke Pembayaran</strong>, atau <strong>Kosongkan Keranjang</strong> bila ingin membatalkan.</li>
+                <li>Untuk melanjutkan pesanan tertunda, klik <strong>Lanjutkan →</strong> pada salah satu kartu di bagian bawah halaman.</li>
+              </ol>
+              <a class="guide-card-link" href="keranjang.html">Buka Keranjang →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">💳</span><h3>Memproses Pembayaran Tunai, Non-Tunai, dan Utang</h3></div>
+              <ol class="guide-steps">
+                <li>Di halaman <strong>Pembayaran</strong>, pilih metode Tunai, QRIS, Transfer, atau Utang.</li>
+                <li>Untuk tunai, ketuk nominal di numpad atau pilih tombol cepat (Uang Pas, 20.000, 50.000, 100.000). Pastikan kotak kembalian berwarna hijau.</li>
+                <li>Untuk QRIS/Transfer, minta pelanggan membayar lalu tekan <strong>Konfirmasi Bayar</strong>.</li>
+                <li>Untuk <strong>Utang</strong>, pilih pelanggan, periksa sisa batas kredit, tentukan tanggal jatuh tempo, lalu konfirmasi. Total tagihan masuk sebagai piutang.</li>
+                <li>Setelah berhasil, Anda akan diarahkan ke halaman struk.</li>
+              </ol>
+              <a class="guide-card-link" href="pembayaran.html">Buka Halaman Pembayaran →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">📱</span><h3>Mencetak dan Mengirim Struk ke WhatsApp</h3></div>
+              <ol class="guide-steps">
+                <li>Setelah pembayaran sukses, halaman <strong>Struk</strong> menampilkan pratinjau nota.</li>
+                <li>Periksa ringkasan pembeli, metode, nominal dibayar, dan kembalian. Untuk transaksi Utang, struk juga menampilkan jatuh tempo dan sisa tagihan.</li>
+                <li>Isi nomor WhatsApp pelanggan, lalu klik <strong>Kirim Struk ke WhatsApp</strong> (simulasi).</li>
+                <li>Klik <strong>Cetak Struk</strong> untuk membuka dialog cetak — hanya area struk yang tercetak.</li>
+                <li>Klik <strong>+ Transaksi Baru</strong> untuk kembali ke kasir.</li>
+              </ol>
+              <a class="guide-card-link" href="struk.html">Buka Contoh Struk →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">📦</span><h3>Mengelola Stok dan Produk</h3></div>
+              <ol class="guide-steps">
+                <li>Buka <strong>Stok Produk</strong> untuk melihat total SKU, stok menipis, stok habis, dan nilai inventaris.</li>
+                <li>Gunakan pencarian serta filter status/kategori untuk menemukan produk.</li>
+                <li>Klik <strong>+ Tambah Produk</strong> untuk membuat produk baru, atau <strong>Edit</strong> untuk mengubah data.</li>
+                <li>Isi nama, SKU unik, kategori, harga jual, harga modal, stok, emoji, dan deskripsi.</li>
+                <li>Status <em>Aman</em> (stok &gt; 6), <em>Menipis</em> (1–6), dan <em>Habis</em> (0) dihitung otomatis.</li>
+              </ol>
+              <a class="guide-card-link" href="stok.html">Buka Stok Produk →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">📊</span><h3>Membaca Laporan Penjualan</h3></div>
+              <ol class="guide-steps">
+                <li>Buka <strong>Laporan Penjualan</strong> untuk melihat omset, jumlah transaksi, dan keuntungan kotor hari ini.</li>
+                <li>Gunakan grafik batang 7 hari untuk mengenali pola ramai dan sepi pembeli.</li>
+                <li>Periksa daftar <strong>Produk Terlaris</strong> untuk menentukan prioritas restock.</li>
+                <li>Gulir ke tabel <strong>Riwayat Transaksi Terbaru</strong> untuk melihat transaksi beserta metode dan statusnya.</li>
+              </ol>
+              <a class="guide-card-link" href="laporan.html">Buka Laporan Penjualan →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">👥</span><h3>Mengelola Pelanggan dan Piutang</h3></div>
+              <ol class="guide-steps">
+                <li>Buka <strong>Pelanggan &amp; Piutang</strong> untuk melihat total pelanggan, piutang beredar, dan pelanggan jatuh tempo.</li>
+                <li>Klik <strong>+ Tambah Pelanggan</strong> dan isi nama, nomor WhatsApp, catatan, serta batas kredit.</li>
+                <li>Klik <strong>+ Catat Utang</strong> untuk menambah tagihan manual beserta nominal, jatuh tempo, dan catatan. Nominal dibatasi sisa batas kredit pelanggan.</li>
+                <li>Klik <strong>Rincian ▾</strong> pada baris pelanggan untuk melihat riwayat transaksi, item yang dibeli, total belanja, dan sisa utang per transaksi.</li>
+                <li>Klik <strong>Ingatkan WA</strong> untuk mengirim pengingat tagihan (simulasi).</li>
+                <li>Klik <strong>Catat Cicilan</strong>, masukkan nominal, lalu simpan. Cicilan dialokasikan otomatis ke transaksi utang tertua terlebih dahulu (FIFO), dan status berubah menjadi <em>Lunas</em> saat sisa piutang Rp 0.</li>
+              </ol>
+              <a class="guide-card-link" href="pelanggan.html">Buka Pelanggan &amp; Piutang →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">⚙️</span><h3>Mengatur Profil Toko, Pengguna, dan Shift</h3></div>
+              <ol class="guide-steps">
+                <li>Buka <strong>Pengaturan Toko</strong> untuk mengubah nama, telepon, alamat, email, jam buka/tutup, dan catatan struk.</li>
+                <li>Klik <strong>Simpan Perubahan</strong>; data struk dan header aplikasi ikut diperbarui.</li>
+                <li>Pada daftar <strong>Pengguna &amp; Hak Akses</strong>, ubah peran anggota tim antara Owner dan Kasir.</li>
+                <li>Periksa kartu <strong>Jadwal &amp; Rekap Shift</strong> untuk melihat kas awal, penjualan, pengeluaran, dan kas sistem.</li>
+              </ol>
+              <a class="guide-card-link" href="pengaturan.html">Buka Pengaturan Toko →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">🖨️</span><h3>Menyiapkan Printer Thermal</h3></div>
+              <ol class="guide-steps">
+                <li>Buka <strong>Printer Thermal</strong> dan periksa status koneksi di kartu atas.</li>
+                <li>Klik <strong>Putuskan Koneksi</strong> / <strong>Hubungkan Printer</strong> untuk mengubah status (simulasi).</li>
+                <li>Atur nama printer, ukuran kertas 58mm atau 80mm, header, footer, dan cetak otomatis.</li>
+                <li>Pantau pratinjau di panel kanan, lalu klik <strong>Simpan Pengaturan</strong>.</li>
+                <li>Klik <strong>Tes Cetak Nota</strong> untuk simulasi pengiriman struk uji ke printer.</li>
+              </ol>
+              <a class="guide-card-link" href="printer.html">Buka Printer Thermal →</a>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-card-head"><span class="guide-emoji" aria-hidden="true">🧭</span><h3>Memutar Ulang Tutorial Interaktif</h3></div>
+              <ol class="guide-steps">
+                <li>Tutorial interaktif tersedia di setiap halaman aplikasi: Kasir (POS), Keranjang, Stok, Laporan, Pelanggan, Pengaturan, Printer, dan Pusat Bantuan. Setiap tur muncul otomatis saat halaman pertama kali dibuka di sesi baru.</li>
+                <li>Gunakan tombol <strong>Lanjut →</strong> untuk berpindah langkah dan <strong>Kembali</strong> untuk mengulang.</li>
+                <li>Klik <strong>Lewati tutorial</strong> untuk menutup tur kapan saja.</li>
+                <li>Untuk memutar ulang, buka tombol <strong>Butuh bantuan?</strong> di kanan bawah lalu pilih “Putar ulang tutorial” untuk mengulang tur halaman yang sedang dibuka.</li>
+              </ol>
+              <a class="guide-card-link" href="pos.html?tour=1">Putar Ulang Tutorial Kasir →</a>
+            </article>
+          </div>
+          <div class="doc-empty" id="docEmpty" hidden>Tidak ada panduan yang cocok dengan kata kunci tersebut. Coba kata lain seperti “kasir”, “stok”, atau “printer”.</div>
+        </section>
+
+        <section class="doc-section" id="arsitektur" aria-labelledby="iaTitle">
+          <div class="doc-section-head">
+            <h2 id="iaTitle"><span class="sec-ico" aria-hidden="true">🗺️</span>Arsitektur Informasi &amp; Sitemap</h2>
+            <p>Struktur halaman KasirKu dirancang agar pengguna selalu tahu posisinya: halaman publik untuk akuisisi, lalu ruang kerja aplikasi yang dibagi menjadi tiga kelompok tugas. Referensi: <a href="https://www.figma.com/resource-library/what-is-information-architecture/" target="_blank" rel="noopener">What is Information Architecture (Figma)</a>.</p>
+          </div>
+
+          <figure class="sitemap-figure" aria-label="Diagram sitemap KasirKu SaaS">
+            <div class="ia-tree">
+              <div class="ia-root-box">KasirKu SaaS<small>Platform kasir berbasis web untuk UMKM</small></div>
+              <div class="ia-stem" aria-hidden="true"></div>
+              <div class="ia-bus" aria-hidden="true"></div>
+              <div class="ia-cols">
+                <div class="ia-col">
+                  <div class="ia-col-head">Publik<small>Akuisisi &amp; akses</small></div>
+                  <div class="ia-list">
+                    <a href="index.html">Landing Page</a>
+                    <a href="login.html">Masuk</a>
+                    <a href="register.html">Daftar</a>
+                    <a href="lupa-password.html">Lupa Sandi</a>
+                  </div>
+                </div>
+                <div class="ia-col">
+                  <div class="ia-col-head">Operasional<small>Transaksi harian</small></div>
+                  <div class="ia-list">
+                    <a href="pos.html">Kasir (POS)</a>
+                    <a href="keranjang.html">Keranjang</a>
+                    <a href="pembayaran.html">Pembayaran</a>
+                    <a href="struk.html">Struk</a>
+                  </div>
+                </div>
+                <div class="ia-col">
+                  <div class="ia-col-head">Inventaris &amp; Analitik<small>Kontrol &amp; wawasan</small></div>
+                  <div class="ia-list">
+                    <a href="stok.html">Stok Produk</a>
+                    <a href="laporan.html">Laporan Penjualan</a>
+                    <a href="pelanggan.html">Pelanggan &amp; Piutang</a>
+                  </div>
+                </div>
+                <div class="ia-col">
+                  <div class="ia-col-head">Sistem &amp; Bantuan<small>Konfigurasi &amp; dukungan</small></div>
+                  <div class="ia-list">
+                    <a href="pengaturan.html">Pengaturan Toko</a>
+                    <a href="printer.html">Printer Thermal</a>
+                    <a class="is-current" href="dokumentasi.html" aria-current="page">Pusat Bantuan</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </figure>
+
+          <div class="ia-systems">
+            <article class="ia-system">
+              <span class="ia-system-icon" aria-hidden="true">🗂️</span>
+              <h4>Organization Systems</h4>
+              <p>Konten dikelompokkan berdasarkan tugas pengguna: Operasional (transaksi), Inventaris &amp; Analitik (stok, laporan, pelanggan), dan Sistem (pengaturan, printer, bantuan).</p>
+              <small>4 kelompok tugas</small>
+            </article>
+            <article class="ia-system">
+              <span class="ia-system-icon" aria-hidden="true">🏷️</span>
+              <h4>Labeling Systems</h4>
+              <p>Label menu ringkas dan seragam — “Kasir (POS)”, “Stok Produk”, “Pelanggan &amp; Piutang” — dengan badge status yang langsung menyampaikan makna (Menipis, Jatuh Tempo).</p>
+              <small>Bahasa kasir yang konsisten</small>
+            </article>
+            <article class="ia-system">
+              <span class="ia-system-icon" aria-hidden="true">🧭</span>
+              <h4>Navigation Systems</h4>
+              <p>Sidebar persisten di semua halaman aplikasi, topbar dengan informasi shift, tautan kembali antar-langkah transaksi, serta panduan tur untuk pertama kali memakai kasir.</p>
+              <small>Sidebar + topbar + guided tour</small>
+            </article>
+            <article class="ia-system">
+              <span class="ia-system-icon" aria-hidden="true">🔎</span>
+              <h4>Searching Systems</h4>
+              <p>Pencarian produk di kasir dan stok, filter kategori/status di stok dan pelanggan, serta pencarian panduan di halaman ini membantu menemukan informasi dengan cepat.</p>
+              <small>Cari + filter di halaman kunci</small>
+            </article>
+          </div>
+        </section>
+
+        <section class="doc-section" id="sus" aria-labelledby="susTitle">
+          <div class="doc-section-head">
+            <h2 id="susTitle"><span class="sec-ico" aria-hidden="true">📐</span>Hasil Uji System Usability Scale (SUS)</h2>
+            <p>Pengujian kegunaan dilakukan terhadap 15 responden pelaku UMKM menggunakan kuesioner SUS 10 pernyataan berskala 1–5.</p>
+          </div>
+          <div class="sus-card">
+            <div class="sus-score">
+              <strong>78.86</strong>
+              <span>dari 100</span><br>
+              <em>Grade B+ • Acceptable</em>
+            </div>
+            <div class="sus-detail">
+              <h3>Skor di atas rata-rata industri (68)</h3>
+              <p>Skor 78,86 menunjukkan sistem berada pada kategori <strong>Acceptable</strong> dengan grade <strong>B+</strong>. Responden paling menghargai kecepatan pencatatan transaksi dan kemudahan membaca ringkasan keranjang; area yang masih bisa ditingkatkan adalah konsistensi istilah pada laporan.</p>
+              <div class="sus-bars">
+                <div class="sus-bar-row"><span>Kegunaan (Usefulness)</span><div class="sus-bar"><span></span></div><strong>82</strong></div>
+                <div class="sus-bar-row"><span>Kemudahan (Ease of Use)</span><div class="sus-bar"><span></span></div><strong>80</strong></div>
+                <div class="sus-bar-row"><span>Kecepatan (Efficiency)</span><div class="sus-bar"><span></span></div><strong>76</strong></div>
+                <div class="sus-bar-row"><span>Kejelasan (Clarity)</span><div class="sus-bar"><span></span></div><strong>77</strong></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="doc-section" id="faq" aria-labelledby="faqTitle">
+          <div class="doc-section-head">
+            <h2 id="faqTitle"><span class="sec-ico" aria-hidden="true">❓</span>Pertanyaan yang Sering Diajukan</h2>
+            <p>Jawaban singkat untuk pertanyaan umum seputar penggunaan KasirKu SaaS.</p>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Apakah data transaksi saya tersimpan di server?</summary>
+              <div class="faq-body">Versi demo ini menyimpan perubahan (keranjang, produk, pelanggan, transaksi, pengaturan) di <em>localStorage</em> browser Anda, sehingga data tetap ada saat halaman dimuat ulang di perangkat yang sama. Pada versi produksi, data akan disinkronkan ke server KasirKu dengan autentikasi akun.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Mengapa keranjang saya sudah berisi dua item saat pertama membuka kasir?</summary>
+              <div class="faq-body">Data awal demo sengaja diisi dua item (Kopi Susu Gula Aren dan Butter Croissant) agar Anda bisa langsung mencoba pembayaran dan melihat perhitungan total. Anda dapat mengubah jumlah atau mengosongkan keranjang kapan saja.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Bagaimana cara menghitung diskon pesanan?</summary>
+              <div class="faq-body">Diskon diatur di halaman Keranjang. Pilih persentase 0%, 5%, atau 10% pada bagian Ringkasan Pembayaran; potongan dihitung dari subtotal dan total bayar langsung diperbarui, termasuk saat masuk ke halaman Pembayaran.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Apakah saya bisa mencetak struk tanpa printer thermal?</summary>
+              <div class="faq-body">Bisa. Tombol “Cetak Struk” di halaman Struk memakai fitur cetak bawaan browser dan hanya mencetak area nota. Pengaturan ukuran kertas 58mm/80mm, header, dan footer di halaman Printer Thermal dipakai untuk menyesuaikan tampilan nota.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Bagaimana cara mengirim struk ke WhatsApp pelanggan?</summary>
+              <div class="faq-body">Di halaman Struk, isi nomor WhatsApp pelanggan pada kolom yang tersedia (contoh 081234567890) lalu klik “Kirim Struk ke WhatsApp”. Pada demo ini proses pengiriman disimulasikan dan nomor akan divalidasi formatnya terlebih dahulu.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Apa arti status stok Aman, Menipis, dan Habis?</summary>
+              <div class="faq-body">Stok <strong>Aman</strong> bila jumlahnya lebih dari 6 unit, <strong>Menipis</strong> bila 1–6 unit, dan <strong>Habis</strong> bila 0. Produk berstatus Habis otomatis tidak dapat ditambahkan ke keranjang dari layar kasir.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Bagaimana cara mencatat cicilan piutang pelanggan?</summary>
+              <div class="faq-body">Ada dua cara mencatat utang. Pertama, pilih metode <strong>Utang</strong> saat pembayaran pesanan; kedua, buka halaman Pelanggan &amp; Piutang lalu klik <strong>+ Catat Utang</strong> untuk tagihan manual. Keduanya menambah piutang pelanggan, tercatat di riwayat, dan dibatasi sisa batas kredit.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Bagaimana cara memilih pembeli pesanan?</summary>
+              <div class="faq-body">Buka halaman Keranjang, pilih pelanggan pada kolom <strong>Pelanggan</strong> di Ringkasan Pembayaran. Nama pembeli akan terbawa ke halaman Pembayaran dan Struk, sedangkan transaksi tercatat di riwayat pelanggan tersebut. Pilihan pembeli direset saat keranjang dikosongkan atau pesanan selesai.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Bagaimana cara mencatat cicilan piutang pelanggan?</summary>
+              <div class="faq-body">Buka halaman Pelanggan &amp; Piutang, klik “Catat Cicilan” pada pelanggan yang memiliki piutang, lalu masukkan nominal. Cicilan dialokasikan otomatis ke transaksi utang paling lama terlebih dahulu (FIFO); sisa utang tiap transaksi, total piutang, dan status pelanggan diperbarui. Status menjadi Lunas ketika sisa piutang Rp 0.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Mengapa tutorial muncul di setiap halaman aplikasi?</summary>
+              <div class="faq-body">Setiap halaman aplikasi memiliki tur interaktif singkat yang muncul otomatis saat pertama kali dibuka, termasuk setiap kali Anda membuka kembali halaman <em>index.html</em> di sesi browser baru (setelah browser ditutup). Pada sesi baru tersebut data demo direset otomatis seolah Anda pelanggan baru. Dalam sesi yang sama, status “selesai” disimpan per halaman di browser sehingga tur tidak muncul lagi; Anda tetap dapat memutarnya ulang lewat tautan “Putar ulang tutorial” (di tombol bantuan atau halaman ini) untuk halaman yang sedang dibuka.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Apakah KasirKu bisa digunakan untuk beberapa cabang?</summary>
+              <div class="faq-body">Paket Bisnis pada daftar harga mendukung hingga 5 cabang dalam satu akun dengan ringkasan lintas toko. Pada demo ini baru tersedia satu profil toko (Kopi Senja) untuk memperlihatkan alur inti.</div>
+            </details>
+          </div>
+        </section>
+
+        <section class="doc-section" id="kontak" aria-labelledby="kontakTitle">
+          <div class="doc-section-head">
+            <h2 id="kontakTitle"><span class="sec-ico" aria-hidden="true">💬</span>Kontak Dukungan</h2>
+            <p>Masih ada kendala atau ingin memberi masukan? Pilih kanal dukungan yang paling nyaman untuk Anda.</p>
+          </div>
+          <div class="doc-contact">
+            <a class="doc-contact-card" href="https://wa.me/6281234567890?text=Halo%20tim%20KasirKu%2C%20saya%20butuh%20bantuan." target="_blank" rel="noopener">
+              <span class="help-ico" aria-hidden="true">💬</span>
+              <span><strong>WhatsApp Live Chat</strong><span>0812-3456-7890 • Senin–Sabtu, 08.00–20.00 WIB</span></span>
+            </a>
+            <a class="doc-contact-card" href="mailto:support@kasirku.id">
+              <span class="help-ico" aria-hidden="true">✉️</span>
+              <span><strong>Email Support</strong><span>support@kasirku.id • dijawab maksimal 1×24 jam kerja</span></span>
+            </a>
+            <a class="doc-contact-card" href="pos.html?tour=1">
+              <span class="help-ico" aria-hidden="true">🧭</span>
+              <span><strong>Tutorial Interaktif</strong><span>Pelajari setiap halaman aplikasi langkah demi langkah</span></span>
+            </a>
+            <div class="doc-contact-card">
+              <span class="help-ico" aria-hidden="true">📍</span>
+              <span><strong>Kantor Operasional</strong><span>Kopi Senja, Jl. Pemuda No. 12, Klaten, Jawa Tengah</span></span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tour.js"></script>
+</body>
+</html>

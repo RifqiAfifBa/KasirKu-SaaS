@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran — KasirKu SaaS</title>
+  <meta name="description" content="Proses pembayaran tunai, QRIS, transfer bank, atau utang pelanggan di KasirKu dengan kembalian otomatis dan pencatatan piutang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="pembayaran" class="modal-page">
+  <a class="skip-link" href="#main">Lewati ke formulir pembayaran</a>
+
+  <main class="modal-card pay-card" id="main">
+    <header class="modal-header">
+      <div>
+        <h1 class="modal-title" id="payTitle">Pembayaran</h1>
+        <p class="modal-sub" id="payMeta">Menghitung rincian pesanan…</p>
+      </div>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Langkah 2 dari 3</span>
+    </header>
+
+    <div class="modal-body">
+      <div class="pay-body">
+        <section class="pay-left" aria-labelledby="payAmountLabel">
+          <p class="pay-label" id="payAmountLabel">Total tagihan</p>
+          <p class="pay-amount" id="payTotal" aria-live="polite">Rp 0</p>
+
+          <div class="method-toggle" role="group" aria-label="Pilih metode pembayaran">
+            <button class="btn-method is-active" type="button" data-method="tunai" aria-pressed="true">💵 Tunai</button>
+            <button class="btn-method" type="button" data-method="qris" aria-pressed="false">📱 QRIS</button>
+            <button class="btn-method" type="button" data-method="transfer" aria-pressed="false">🏦 Transfer</button>
+            <button class="btn-method" type="button" data-method="utang" aria-pressed="false">🧾 Utang</button>
+          </div>
+
+          <div id="cashPanel">
+            <p class="pay-label">Uang diterima</p>
+            <div class="cash-display" id="cashDisplay" aria-live="polite" aria-atomic="true">Rp 0</div>
+
+            <div class="quick-pills" role="group" aria-label="Nominal uang cepat">
+              <button class="quick-pill" type="button" data-quick="pas">Uang Pas</button>
+              <button class="quick-pill" type="button" data-quick="20000">20.000</button>
+              <button class="quick-pill" type="button" data-quick="50000">50.000</button>
+              <button class="quick-pill" type="button" data-quick="100000">100.000</button>
+            </div>
+
+            <div class="change-box is-empty" id="changeBox" role="status" aria-live="polite">
+              <span class="change-label" id="changeLabel">Kembalian</span>
+              <p class="change-sub" id="changeSub">Masukkan nominal uang diterima</p>
+              <p class="change-val" id="changeVal">Rp 0</p>
+            </div>
+          </div>
+
+          <div id="noncashPanel" hidden>
+            <div class="noncash-panel">
+              <div class="qr-box" id="qrBox" role="img" aria-label="Kode QR pembayaran simulasi"></div>
+              <p class="noncash-title" id="noncashTitle">Scan QRIS untuk membayar</p>
+              <p class="noncash-desc" id="noncashDesc">Minta pelanggan memindai kode QRIS di atas dengan aplikasi bank atau e-wallet. Tekan Konfirmasi Bayar setelah notifikasi pembayaran masuk.</p>
+              <span class="noncash-note">Kode QR ini hanya simulasi untuk demo antarmuka.</span>
+            </div>
+          </div>
+
+          <div id="utangPanel" hidden>
+            <div class="utang-panel">
+              <div class="field">
+                <label for="utangCustomer">Pelanggan yang berutang</label>
+                <select class="select" id="utangCustomer" name="utangCustomer">
+                  <option value="">— Pilih pelanggan —</option>
+                </select>
+                <p class="field-error" aria-live="polite"></p>
+              </div>
+              <div class="utang-info" id="utangInfo" aria-live="polite">Pilih pelanggan untuk melihat sisa batas kredit.</div>
+              <div class="field">
+                <label for="utangTempo">Tanggal jatuh tempo</label>
+                <input class="input" type="date" id="utangTempo" name="utangTempo" required>
+                <p class="field-error" aria-live="polite"></p>
+              </div>
+              <p class="utang-note">Tagihan akan dicatat sebagai piutang pelanggan. Stok tetap berkurang dan pembayaran cicilan dapat dicatat dari halaman Pelanggan &amp; Piutang.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="pay-right" aria-label="Input nominal pembayaran">
+          <p class="pay-right-note" id="payRightNote">Ketik nominal uang yang diterima menggunakan tombol di bawah, atau pilih salah satu nominal cepat di sebelah kiri.</p>
+
+          <div class="numpad" id="numpad" role="group" aria-label="Tombol angka nominal pembayaran">
+            <button class="num-btn" type="button" data-num="1">1</button>
+            <button class="num-btn" type="button" data-num="2">2</button>
+            <button class="num-btn" type="button" data-num="3">3</button>
+            <button class="num-btn" type="button" data-num="4">4</button>
+            <button class="num-btn" type="button" data-num="5">5</button>
+            <button class="num-btn" type="button" data-num="6">6</button>
+            <button class="num-btn" type="button" data-num="7">7</button>
+            <button class="num-btn" type="button" data-num="8">8</button>
+            <button class="num-btn" type="button" data-num="9">9</button>
+            <button class="num-btn" type="button" data-num="000" aria-label="Tambah tiga nol">000</button>
+            <button class="num-btn" type="button" data-num="0">0</button>
+            <button class="num-btn" type="button" data-num="back" aria-label="Hapus satu digit">⌫</button>
+          </div>
+
+          <button class="btn btn-success btn-confirm" type="button" id="confirmPayBtn">Konfirmasi Bayar ✓</button>
+        </section>
+      </div>
+    </div>
+
+    <footer class="modal-page-foot">
+      <a href="keranjang.html">← Kembali ke Keranjang</a>
+      <span>Pembayaran diproses secara lokal untuk keperluan demo KasirKu SaaS.</span>
+    </footer>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

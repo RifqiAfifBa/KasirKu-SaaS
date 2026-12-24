@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang — KasirKu SaaS</title>
+  <meta name="description" content="Periksa item pesanan, atur jumlah, beri diskon, dan lanjutkan ke pembayaran di KasirKu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="keranjang" class="app-page">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi aplikasi">
+      <a class="side-brand" href="index.html" aria-label="KasirKu SaaS beranda">
+        <span class="side-logo" aria-hidden="true">K</span>
+        <span class="side-brand-text"><strong>KasirKu</strong><span>Kopi Senja • Klaten</span></span>
+      </a>
+      <nav class="side-nav" aria-label="Menu utama">
+        <span class="side-label">Operasional</span>
+        <a class="side-link" href="pos.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Kasir (POS)</span>
+        </a>
+        <a class="side-link is-active" href="keranjang.html" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 3h2l2.4 12.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 7H6"/></svg>
+          <span>Keranjang</span>
+          <span class="side-count" id="sideCartCount" hidden>0</span>
+        </a>
+        <span class="side-label">Inventaris &amp; Analitik</span>
+        <a class="side-link" href="stok.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>
+          <span>Stok Produk</span>
+          <span class="side-count" id="sideLowCount" hidden>0</span>
+        </a>
+        <a class="side-link" href="laporan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+          <span>Laporan Penjualan</span>
+        </a>
+        <a class="side-link" href="pelanggan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.5a3 3 0 0 1 0 5.5"/><path d="M18.5 20a5.5 5.5 0 0 0-3-4.9"/></svg>
+          <span>Pelanggan &amp; Piutang</span>
+        </a>
+        <span class="side-label">Sistem</span>
+        <a class="side-link" href="pengaturan.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9L7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+          <span>Pengaturan Toko</span>
+        </a>
+        <a class="side-link" href="printer.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="6" y="13" width="12" height="8" rx="1"/><path d="M6 17H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-3"/></svg>
+          <span>Printer Thermal</span>
+        </a>
+        <a class="side-link" href="dokumentasi.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Pusat Bantuan</span>
+        </a>
+      </nav>
+      <div class="side-foot">
+        <div class="shift-card">
+          <span class="shift-card-label">Shift Aktif</span>
+          <div class="shift-card-title"><span class="shift-dot" aria-hidden="true"></span>Shift Pagi</div>
+          <p class="shift-card-meta">08.00 – 16.00 • Kasir Budi Santoso</p>
+        </div>
+        <div class="side-user">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <div class="side-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></div>
+          <a class="side-logout" href="index.html" aria-label="Keluar ke beranda" title="Keluar">⏻</a>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim" aria-hidden="true"></div>
+
+    <main class="app-main" id="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka navigasi" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <span class="topbar-shift"><span class="dot" aria-hidden="true"></span>Shift Pagi • Budi Santoso</span>
+        <div class="topbar-spacer"></div>
+        <a class="icon-btn" href="printer.html" aria-label="Pengaturan printer thermal" title="Printer Thermal">🖨️</a>
+        <a class="topbar-user" href="pengaturan.html" aria-label="Buka pengaturan akun">
+          <span class="avatar avatar-sm" aria-hidden="true">BS</span>
+          <span class="topbar-user-text"><strong>Budi Santoso</strong><span>Kasir • Shift Pagi</span></span>
+        </a>
+      </header>
+
+      <div class="page-body">
+        <div class="page-intro">
+          <div>
+            <p class="eyebrow">Keranjang</p>
+            <h1>Periksa Pesanan</h1>
+            <p>Sesuaikan jumlah item, beri diskon bila perlu, lalu lanjutkan ke pembayaran.</p>
+          </div>
+          <div class="page-intro-actions">
+            <a class="btn btn-outline btn-sm" href="pos.html">← Kembali ke Kasir</a>
+          </div>
+        </div>
+
+        <div id="cartEmpty" class="card empty-state" hidden>
+          <span class="empty-emoji" aria-hidden="true">🧺</span>
+          <h2>Keranjang masih kosong</h2>
+          <p>Belum ada produk yang dipilih untuk pesanan ini. Buka katalog kasir dan tambahkan produk yang dibeli pelanggan.</p>
+          <div class="empty-actions">
+            <a class="btn btn-primary" href="pos.html">Buka Katalog Produk</a>
+            <a class="btn btn-outline" href="dokumentasi.html#panduan">Lihat panduan kasir</a>
+          </div>
+        </div>
+
+        <div class="checkout-grid" id="checkoutGrid">
+          <section class="card cart-card" aria-label="Daftar item pesanan">
+            <div class="cart-head">
+              <h2>Pesanan <span id="cartOrderId">#TRX-1083</span></h2>
+              <div class="cart-head-meta">
+                <span class="badge badge-blue" id="cartCountBadge">0 item</span>
+                <span id="cartBuyerName">Pelanggan umum</span>
+                <span>Kasir Budi Santoso</span>
+              </div>
+            </div>
+            <div class="cart-rows" id="cartRows"></div>
+            <div class="cart-card-foot">
+              <a class="btn btn-ghost btn-sm" href="pos.html">+ Tambah Produk Lain</a>
+              <button class="btn btn-ghost btn-sm btn-danger-text" type="button" id="clearCartBtn">Kosongkan Keranjang</button>
+            </div>
+          </section>
+
+          <aside class="card summary-card" aria-label="Ringkasan pembayaran">
+            <h2>Ringkasan Pembayaran</h2>
+            <div class="field buyer-field">
+              <label for="cartCustomerSelect">Pembeli pesanan ini</label>
+              <select class="select" id="cartCustomerSelect" name="cartCustomerSelect">
+                <option value="">Pelanggan umum</option>
+              </select>
+              <p class="form-hint">Pilih pelanggan agar riwayat belanjanya tercatat. Pilihan ini terbawa ke pembayaran dan struk.</p>
+            </div>
+            <div class="summary-row"><span>Jumlah item</span><strong id="summaryQty">0</strong></div>
+            <div class="summary-row"><span>Subtotal</span><strong id="summarySubtotal">Rp 0</strong></div>
+            <div class="field">
+              <label for="discountSelect">Diskon pesanan</label>
+              <select class="select" id="discountSelect" name="discountSelect">
+                <option value="0">Tanpa diskon (0%)</option>
+                <option value="5">Diskon member (5%)</option>
+                <option value="10">Promo spesial (10%)</option>
+              </select>
+            </div>
+            <div class="summary-row"><span>Potongan</span><strong class="text-green" id="summaryDiskon">- Rp 0</strong></div>
+            <div class="summary-total">
+              <span class="summary-total-label">Total Bayar</span>
+              <strong id="summaryTotal">Rp 0</strong>
+            </div>
+            <p class="summary-note">Pastikan jumlah dan varian produk sudah sesuai sebelum melanjutkan. Stok produk akan berkurang otomatis setelah pembayaran berhasil.</p>
+            <a class="btn btn-success btn-lg" href="pembayaran.html">Lanjut ke Pembayaran →</a>
+            <a class="btn btn-outline" href="pos.html">Kembali ke Kasir</a>
+          </aside>
+        </div>
+
+        <section class="hold-section" aria-labelledby="holdTitle">
+          <div class="section-row-head">
+            <div>
+              <h2 id="holdTitle">Pesanan Tertunda</h2>
+              <p id="holdMeta">0 pesanan aktif</p>
+            </div>
+          </div>
+          <div class="hold-grid" id="holdGrid"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tour.js"></script>
+</body>
+</html>
